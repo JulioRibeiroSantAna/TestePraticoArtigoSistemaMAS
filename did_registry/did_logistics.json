@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:com:resgate:agent:logistics-003",
+  "agentMetadata": {
+    "scopeOfBehavior": "Desobstruir vias de acesso usando maquinário pesado automatizado e coordenar rotas.",
+    "toolset": [
+      {
+        "toolName": "HeavyMachineryAPI",
+        "targetSchemas": ["road.clear", "logistics.route.update"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:com:resgate:agent:medical-002",
+  "agentMetadata": {
+    "scopeOfBehavior": "Coordenar recursos médicos e despachar ambulâncias.",
+    "toolset": [
+      {
+        "toolName": "HospitalResourcesAPI",
+        "targetSchemas": ["medical_assets.request", "hospital_availability.query"]
+      }
+    ]
+  }
+}

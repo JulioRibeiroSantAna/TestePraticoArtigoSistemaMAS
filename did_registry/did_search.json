@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:com:resgate:agent:search-001",
+  "agentMetadata": {
+    "scopeOfBehavior": "Localizar sobreviventes via dados de telemetria de drones.",
+    "toolset": [
+      {
+        "toolName": "DroneTelemetryAPI",
+        "targetSchemas": ["map.read", "drone.telemetry.read"]
+      }
+    ]
+  }
+}
